@@ -1,7 +1,6 @@
-#!/bin/bash
-if [ "$#" = 1 ]
+if [ $# == 1 ]
 then
-        echo "hello $1"
+        echo hi $1
 else
-        echo "need name as param"
+        echo need name as param
 fi
